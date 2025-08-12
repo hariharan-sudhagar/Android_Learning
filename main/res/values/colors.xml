@@ -1,0 +1,9 @@
+<resources>
+    <color name="primaryColor">#4CAF50</color> <!-- Green -->
+    <color name="primaryDark">#388E3C</color>
+    <color name="accentColor">#FFEB3B</color> <!-- Amber -->
+    <color name="textDark">#212121</color>
+    <color name="textLight">#FFFFFF</color>
+    <color name="dividerColor">#E0E0E0</color>
+    <color name="teal_700">#FF018786</color>
+</resources>
